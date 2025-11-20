@@ -1,0 +1,9 @@
+Voici mes captures d’écran demandées :
+## Étape 1
+![Étape 1](screenshots/lab1_Etape1.png)
+
+## Étape 2
+![Étape 2](screenshots/lab1_Etape2.png)
+
+## Étape 3
+![Étape 3](screenshots/lab1_Etape3.png)
